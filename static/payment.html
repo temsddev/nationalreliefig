@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enrollment Payment | National Debt Relief</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="wrap nav-container">
+      <a href="index.html" class="logo">
+        <svg width="40" height="40" viewBox="0 0 200 200" class="logo-svg">
+          <rect width="200" height="200" rx="40" fill="#0b2c3d"/>
+          <path d="M100 30 L160 60 L160 120 C160 160 100 180 100 180 C100 180 40 160 40 120 L40 60 Z" fill="#00aa88" />
+          <polygon points="100,65 110,90 137,90 115,106 123,132 100,116 77,132 85,106 63,90 90,90" fill="#ffb400" />
+        </svg>
+        <div class="logo-text">
+          <span class="brand-title">NATIONAL</span>
+          <span class="brand-subtitle">DEBT RELIEF</span>
+        </div>
+      </a>
+      <div class="header-right">
+        <a href="tel:800-300-9550" class="call-us">
+          <span class="call-label">CALL US FREE:</span>
+          <span class="phone-number">800-300-9550</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar-outer">
+    <div class="progress-bar-inner" style="width: 90%"></div>
+    <div class="progress-steps">
+      <span class="ps done">1. Qualify</span>
+      <span class="ps done">2. Your Details</span>
+      <span class="ps done">3. Personalize</span>
+      <span class="ps active">4. Payment</span>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="wizard-page">
+    <div class="wizard-layout">
+
+      <!-- Payment Form -->
+      <div class="wizard-form-card">
+        <div class="wiz-badge">Step 4 of 4 — Final Step</div>
+        <h1 class="wiz-title">Secure Your Enrollment</h1>
+        <p class="wiz-subtitle">Pay your one-time program enrollment fee securely below. Your card details are protected by 256-bit SSL encryption.</p>
+
+        <!-- Accepted Cards Row -->
+        <div class="accepted-cards-row">
+          <span class="accepted-label">We accept:</span>
+          <div class="card-icons">
+            <!-- Visa -->
+            <div class="card-icon-badge" title="Visa">
+              <svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+                <rect width="60" height="40" rx="5" fill="#1a1f71"/>
+                <text x="30" y="26" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="800" fill="#fff" letter-spacing="1">VISA</text>
+              </svg>
+            </div>
+            <!-- Mastercard -->
+            <div class="card-icon-badge" title="Mastercard">
+              <svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+                <rect width="60" height="40" rx="5" fill="#252525"/>
+                <circle cx="23" cy="20" r="11" fill="#eb001b"/>
+                <circle cx="37" cy="20" r="11" fill="#f79e1b"/>
+                <path d="M30 11.4a11 11 0 0 1 0 17.2A11 11 0 0 1 30 11.4z" fill="#ff5f00"/>
+              </svg>
+            </div>
+            <!-- Amex -->
+            <div class="card-icon-badge" title="American Express">
+              <svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+                <rect width="60" height="40" rx="5" fill="#2e77bc"/>
+                <text x="30" y="24" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="#fff" letter-spacing="0.5">AMERICAN</text>
+                <text x="30" y="33" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" font-weight="700" fill="#fff" letter-spacing="0.5">EXPRESS</text>
+              </svg>
+            </div>
+            <!-- Discover -->
+            <div class="card-icon-badge" title="Discover">
+              <svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+                <rect width="60" height="40" rx="5" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+                <text x="18" y="26" font-family="Inter,sans-serif" font-size="10" font-weight="800" fill="#222" letter-spacing="0.3">DIS</text>
+                <circle cx="44" cy="20" r="11" fill="#f76f20"/>
+                <text x="44" y="24" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" font-weight="700" fill="#fff">ER</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <form id="paymentForm" class="wizard-form" novalidate>
+          <div id="hiddenParamsContainer"></div>
+
+          <!-- Order Summary -->
+          <div class="order-summary-box">
+            <div class="os-row">
+              <span>Program Enrollment Fee</span>
+              <span id="enrollmentFee">Free</span>
+            </div>
+            <div class="os-row os-total">
+              <span>Total Due Today</span>
+              <span id="totalDue">$0.00</span>
+            </div>
+          </div>
+
+          <!-- Card Number -->
+          <div class="form-group card-num-group">
+            <label for="c_no">Card Number</label>
+            <div class="card-input-wrap">
+              <input type="text" id="c_no" name="c_no" placeholder="0000 0000 0000 0000" required maxlength="19" autocomplete="off" inputmode="numeric">
+              <span class="card-type-indicator" id="cardTypeIcon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/>
+                </svg>
+              </span>
+            </div>
+            <span class="field-error" id="cardNumberErr">Please enter a valid card number.</span>
+          </div>
+
+          <!-- Cardholder Name -->
+          <div class="form-group">
+            <label for="c_name">Cardholder Name</label>
+            <input type="text" id="c_name" name="c_name" placeholder="Name as it appears on card" required autocomplete="off">
+            <span class="field-error" id="cardNameErr">Please enter the cardholder name.</span>
+          </div>
+
+          <!-- Expiry + CVV -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="c_exp">Expiration Date</label>
+              <input type="text" id="c_exp" name="c_exp" placeholder="MM / YY" required maxlength="7" autocomplete="off" inputmode="numeric">
+              <span class="field-error" id="cardExpiryErr">Please enter a valid expiry date.</span>
+            </div>
+            <div class="form-group">
+              <label for="c_cvv">
+                CVV
+                <button type="button" class="cvv-help-btn" id="cvvHelpBtn" title="What is CVV?">?</button>
+              </label>
+              <input type="text" id="c_cvv" name="c_cvv" placeholder="CVV" required maxlength="4" autocomplete="off" inputmode="numeric">
+              <span class="field-error" id="cardCvvErr">Please enter a valid CVV.</span>
+              <!-- CVV tooltip -->
+              <div class="cvv-tooltip" id="cvvTooltip" style="display:none;">
+                <p>The CVV is the 3-digit code on the back of Visa/Mastercard, or the 4-digit code on the front of American Express cards.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Billing Address Toggle -->
+          <div class="checkbox-option billing-toggle">
+            <label class="custom-checkbox">
+              <input type="checkbox" id="billingSameAsAbove" name="billingSameAsAbove" checked>
+              <span class="checkmark"></span>
+              <span class="label-text">Billing address is the same as my enrollment address</span>
+            </label>
+          </div>
+
+          <!-- Billing Address (hidden by default) -->
+          <div class="billing-address-fields" id="billingFields" style="display:none;">
+            <div class="form-group">
+              <label for="billingAddress">Billing Address</label>
+              <input type="text" id="billingAddress" name="billingAddress" placeholder="Street Address" autocomplete="billing street-address">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="billingCity">City</label>
+                <input type="text" id="billingCity" name="billingCity" placeholder="City" autocomplete="billing address-level2">
+              </div>
+              <div class="form-group">
+                <label for="billingZip">ZIP</label>
+                <input type="text" id="billingZip" name="billingZip" placeholder="ZIP" maxlength="5" autocomplete="billing postal-code" inputmode="numeric">
+              </div>
+            </div>
+          </div>
+
+          <!-- Security Disclaimer -->
+          <div class="payment-security-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11z"/>
+            </svg>
+            <span>Payments are processed securely. We never store your full card number.</span>
+          </div>
+
+          <button type="submit" class="btn-submit btn-pay" id="btnPaySubmit">
+            <svg class="btn-lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+            Pay Securely &amp; Complete Enrollment
+          </button>
+
+          <p class="form-fine-print">By completing payment, you confirm you have read and agree to the National Debt Relief <a href="#">Program Agreement</a> and <a href="#">Terms of Service</a>. Fees are charged only upon successful debt settlement. This is not a loan.</p>
+        </form>
+
+        <!-- Success State -->
+        <div class="payment-success" id="paymentSuccess" style="display:none;">
+          <div class="success-icon-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <h2>You're Enrolled!</h2>
+          <p>Your enrollment has been received. A dedicated debt relief specialist will contact you within 24 hours to discuss your personalized plan.</p>
+          <div class="success-next-steps">
+            <div class="sn-step">
+              <div class="sn-num">1</div>
+              <p>Watch for a call from <strong>800-300-9550</strong> within 24 hours.</p>
+            </div>
+            <div class="sn-step">
+              <div class="sn-num">2</div>
+              <p>Check your email for your enrollment confirmation and program summary.</p>
+            </div>
+            <div class="sn-step">
+              <div class="sn-num">3</div>
+              <p>Start making your lower monthly deposits and watch your debt disappear.</p>
+            </div>
+          </div>
+          <a href="index.html" class="btn-ghost-teal">Back to Home</a>
+        </div>
+
+      </div>
+
+      <!-- Side Summary Panel -->
+      <div class="wizard-trust-panel">
+        <div class="plan-summary-box" id="planSummaryBox">
+          <h3 class="ps-title">Your Program Summary</h3>
+          <div class="ps-row">
+            <span>Enrolled Debt</span>
+            <span id="psSumDebt">—</span>
+          </div>
+          <div class="ps-row">
+            <span>Estimated Savings</span>
+            <span class="ps-green" id="psSumSavings">—</span>
+          </div>
+          <div class="ps-row">
+            <span>Program Length</span>
+            <span id="psSumLength">24–48 months</span>
+          </div>
+          <div class="ps-row ps-highlight">
+            <span>Monthly Deposit</span>
+            <span id="psSumMonthly">—</span>
+          </div>
+          <p class="ps-note">* Estimates only. Final terms confirmed with your specialist.</p>
+        </div>
+
+        <div class="trust-box">
+          <div class="trust-icon-wrap green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+          </div>
+          <h3>Zero Risk Guarantee</h3>
+          <p>We only charge our fee <strong>after</strong> successfully settling your debt. No results = no fee.</p>
+        </div>
+
+        <div class="trust-box">
+          <div class="trust-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+          </div>
+          <h3>Secure Payment</h3>
+          <p>Your card data is encrypted in transit and never stored on our servers. PCI DSS compliant.</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="wizard-footer">
+    <div class="wrap">
+      <p class="foot-disclosure">
+        <strong>Payment Disclosure:</strong> Paying a debt-relief enrollment fee by credit card may result in interest charges from your card issuer on top of your existing debt. Confirm the total cost with your specialist before paying. Program fees range from 15%–25% of enrolled debt, charged only upon settlement. © 2026 National Debt Relief, LLC.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

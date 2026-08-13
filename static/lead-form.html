@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get matched with a provider — CompareMyDebt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo">
+      <svg class="mark" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#1F4B43"/><path d="M9 17.5L14 22L23 11" stroke="#C89B3C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      CompareMyDebt
+    </a>
+    <a href="index.html" class="btn-ghost" style="padding:8px 16px;">Back to comparison</a>
+  </div>
+</header>
+
+<div class="form-wrap">
+  <div class="form-card">
+    <div class="form-fields">
+      <span class="eyebrow">Get matched</span>
+      <h1>Tell us a bit about your debt</h1>
+      <p class="lead-sub">We'll match you with providers that fit your situation. No Social Security number, no payment details — just enough to point you in the right direction.</p>
+
+      <form data-lead-form>
+        <div class="field-row">
+          <div class="field">
+            <label for="firstName">First name</label>
+            <input type="text" id="firstName" name="firstName" required autocomplete="given-name">
+          </div>
+          <div class="field">
+            <label for="lastName">Last name</label>
+            <input type="text" id="lastName" name="lastName" required autocomplete="family-name">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com">
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone number <span class="hint">(so a provider can follow up)</span></label>
+          <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="(555) 123-4567">
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="state">State</label>
+            <select id="state" name="state" required>
+              <option value="" disabled selected>Select your state</option>
+              <option>Alabama</option><option>Alaska</option><option>Arizona</option><option>Arkansas</option>
+              <option>California</option><option>Colorado</option><option>Connecticut</option><option>Delaware</option>
+              <option>Florida</option><option>Georgia</option><option>Hawaii</option><option>Idaho</option>
+              <option>Illinois</option><option>Indiana</option><option>Iowa</option><option>Kansas</option>
+              <option>Kentucky</option><option>Louisiana</option><option>Maine</option><option>Maryland</option>
+              <option>Massachusetts</option><option>Michigan</option><option>Minnesota</option><option>Mississippi</option>
+              <option>Missouri</option><option>Montana</option><option>Nebraska</option><option>Nevada</option>
+              <option>New Hampshire</option><option>New Jersey</option><option>New Mexico</option><option>New York</option>
+              <option>North Carolina</option><option>North Dakota</option><option>Ohio</option><option>Oklahoma</option>
+              <option>Oregon</option><option>Pennsylvania</option><option>Rhode Island</option><option>South Carolina</option>
+              <option>South Dakota</option><option>Tennessee</option><option>Texas</option><option>Utah</option>
+              <option>Vermont</option><option>Virginia</option><option>Washington</option><option>West Virginia</option>
+              <option>Wisconsin</option><option>Wyoming</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="debtAmount">Estimated total debt</label>
+            <select id="debtAmount" name="debtAmount" required>
+              <option value="" disabled selected>Select a range</option>
+              <option>Under $5,000</option>
+              <option>$5,000 – $10,000</option>
+              <option>$10,000 – $25,000</option>
+              <option>$25,000 – $50,000</option>
+              <option>Over $50,000</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="debtType">Type of debt <span class="hint">(optional)</span></label>
+          <select id="debtType" name="debtType">
+            <option value="" selected>Select if known</option>
+            <option>Credit card debt</option>
+            <option>Medical debt</option>
+            <option>Personal loans</option>
+            <option>Mixed / multiple types</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <label class="consent">
+          <input type="checkbox" required>
+          I agree to be contacted by CompareMyDebt.com and matched providers by phone, text, or email about debt relief options. Message and data rates may apply. This isn't a condition of any purchase.
+        </label>
+
+        <button type="submit" class="btn-primary form-submit" data-submit-btn>Get matched with a provider</button>
+        <p class="form-note">We never ask for your Social Security number or payment details on this form.</p>
+      </form>
+    </div>
+
+    <div class="form-success">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.5 2.5L16 9"/></svg>
+      <h2>You're on the list</h2>
+      <p>A matched provider will reach out using the contact details you gave us. In the meantime, you can keep comparing options below.</p>
+      <a href="index.html#compare" class="btn-ghost" style="margin-top:20px;display:inline-block;">Back to comparison</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-disclosure">
+      CompareMyDebt.com is an independent comparison site. Submitting this form connects you with one or more debt relief providers who may contact you directly. We may receive compensation when you're matched with or enroll through a provider.
+    </p>
+    <div class="foot-bottom">
+      <span>© 2026 CompareMyDebt.com — All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

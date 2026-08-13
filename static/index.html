@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>National Debt Relief | Pay Less Than You Owe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Sticky Header -->
+  <header>
+    <div class="wrap nav-container">
+      <div class="logo">
+        <svg width="40" height="40" viewBox="0 0 200 200" class="logo-svg">
+          <rect width="200" height="200" rx="40" fill="#0b2c3d"/>
+          <path d="M100 30 L160 60 L160 120 C160 160 100 180 100 180 C100 180 40 160 40 120 L40 60 Z" fill="#00aa88" />
+          <polygon points="100,65 110,90 137,90 115,106 123,132 100,116 77,132 85,106 63,90 90,90" fill="#ffb400" />
+        </svg>
+        <div class="logo-text">
+          <span class="brand-title">NATIONAL</span>
+          <span class="brand-subtitle">DEBT RELIEF</span>
+        </div>
+      </div>
+      <div class="header-right">
+        <a href="tel:800-300-9550" class="call-us">
+          <span class="call-label">CALL US FREE:</span>
+          <span class="phone-number">800-300-9550</span>
+        </a>
+        <button class="btn-chat" id="chatButton">Chat Now</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="wrap hero-grid">
+      <!-- Hero Wording -->
+      <div class="hero-left">
+        <h1 class="hero-title">Need Debt Relief? Pay Less Than You Owe In Less Time Than You Think.</h1>
+        <ul class="hero-bullet-points">
+          <li>
+            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span><strong>Pay Up To 45% Less</strong> Than You Owe*</span>
+          </li>
+          <li>
+            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span><strong>Debt Free</strong> In As Little As 24-48 Months*</span>
+          </li>
+          <li>
+            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span><strong>Free Consultation</strong> & Zero Up-Front Fees</span>
+          </li>
+        </ul>
+
+        <!-- Trust Mini Badges (Hero footer) -->
+        <div class="hero-ratings">
+          <div class="rating-item">
+            <span class="rating-logo-text">Trustpilot</span>
+            <div class="stars-row">★★★★★</div>
+            <span class="rating-stats">4.6 out of 5 · 13k+ reviews</span>
+          </div>
+          <div class="rating-item">
+            <span class="rating-logo-text">BBB ACCREDITED</span>
+            <span class="bbb-grade">A+ Rating</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 1 Qualification Card -->
+      <div class="hero-right">
+        <div class="qualification-card">
+          <div class="card-header">
+            <h2>See If You Qualify</h2>
+            <p>It only takes 60 seconds and won't affect your credit score.</p>
+          </div>
+          
+          <form action="details.html" method="GET" id="step1Form" class="wizard-form">
+            <!-- Hidden inputs container for query params propagation -->
+            <div id="hiddenParamsContainer"></div>
+
+            <div class="form-group">
+              <label for="debtAmount">How much debt do you have?</label>
+              <select name="debtAmount" id="debtAmount" required>
+                <option value="" disabled selected>Select debt amount</option>
+                <option value="7500">$7,500 - $9,999</option>
+                <option value="10000">$10,000 - $14,999</option>
+                <option value="15000">$15,000 - $19,999</option>
+                <option value="20000">$20,000 - $24,999</option>
+                <option value="25000">$25,000 - $29,999</option>
+                <option value="30000">$30,000 - $39,999</option>
+                <option value="40000">$40,000 - $49,999</option>
+                <option value="50000">$50,000 - $79,999</option>
+                <option value="80000">$80,000 - $99,999</option>
+                <option value="100000">$100,000+</option>
+              </select>
+            </div>
+
+            <!-- Dynamically revealed checkboxes -->
+            <div class="dynamic-checkboxes-container" id="dynamicChecks" style="display: none;">
+              <div class="checkbox-option">
+                <label class="custom-checkbox">
+                  <input type="checkbox" name="debtTypeCC" id="debtTypeCC" checked>
+                  <span class="checkmark"></span>
+                  <span class="label-text">Most of my debt is from credit cards</span>
+                </label>
+              </div>
+              <div class="checkbox-option">
+                <label class="custom-checkbox">
+                  <input type="checkbox" name="steadyIncome" id="steadyIncome" checked>
+                  <span class="checkmark"></span>
+                  <span class="label-text">Yes, I have a steady income</span>
+                </label>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-submit" id="btnStep1Submit" disabled>See if You Qualify</button>
+          </form>
+          <div class="form-card-footer">
+            <svg class="secure-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <span>Safe & Secure 256-bit SSL Encryption</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Badges Section -->
+  <section class="trust-badges-section">
+    <div class="wrap badges-grid">
+      <div class="badge-card">
+        <span class="badge-title">Trustpilot</span>
+        <div class="stars-display" data-rating="4.6">★★★★★</div>
+        <span class="badge-text">Rated Excellent</span>
+      </div>
+      <div class="badge-card">
+        <span class="badge-title">BBB</span>
+        <span class="badge-value">A+ Accredited</span>
+        <span class="badge-text">Business Rating</span>
+      </div>
+      <div class="badge-card">
+        <span class="badge-title">ConsumerAffairs</span>
+        <div class="stars-display" data-rating="4.7">★★★★★</div>
+        <span class="badge-text">44k+ Verified Reviews</span>
+      </div>
+      <div class="badge-card">
+        <span class="badge-title">TopTenReviews</span>
+        <div class="stars-display" data-rating="4.9">★★★★★</div>
+        <span class="badge-text">#1 Best Debt Relief</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Testimonials Section -->
+  <section class="testimonials-section">
+    <div class="wrap">
+      <div class="section-heading text-center">
+        <h2>Real Savings From Real Clients</h2>
+        <p>National Debt Relief has resolved over $10 Billion in debt since 2009. Here are some of our client stories.</p>
+      </div>
+
+      <div class="testimonials-slider">
+        <!-- Interactive Carousel Cards -->
+        <div class="testimonials-container">
+          <div class="testimonial-card active" data-index="0">
+            <div class="testimonial-meta">
+              <span class="client-name">Michelle V.</span>
+              <span class="client-saving-pill">Saved 23%</span>
+            </div>
+            <p class="testimonial-quote">"I had over $19,000 in credit card debt and was paying $650 a month in minimums. NDR resolved it for $14,756, and my monthly payment was lowered to $398."</p>
+            <div class="financial-stats">
+              <div class="stat-box">
+                <span class="stat-label">Total Debt</span>
+                <span class="stat-value">$19,164</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">New Balance</span>
+                <span class="stat-value">$14,756</span>
+              </div>
+              <div class="stat-box highlighted">
+                <span class="stat-label">Total Savings</span>
+                <span class="stat-value">$4,408</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" data-index="1">
+            <div class="testimonial-meta">
+              <span class="client-name">Eric H.</span>
+              <span class="client-saving-pill">Saved 37%</span>
+            </div>
+            <p class="testimonial-quote">"National Debt Relief changed my life. I had $47,519 in debt and was facing bankruptcy. They negotiated it down to $29,936. My credit card stress is gone!"</p>
+            <div class="financial-stats">
+              <div class="stat-box">
+                <span class="stat-label">Total Debt</span>
+                <span class="stat-value">$47,519</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">New Balance</span>
+                <span class="stat-value">$29,936</span>
+              </div>
+              <div class="stat-box highlighted">
+                <span class="stat-label">Total Savings</span>
+                <span class="stat-value">$17,583</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" data-index="2">
+            <div class="testimonial-meta">
+              <span class="client-name">Lindsay H.</span>
+              <span class="client-saving-pill">Saved 29%</span>
+            </div>
+            <p class="testimonial-quote">"They were so professional throughout the process. They consolidated my $32,693 medical bills and card debt into a single payment of $506, saving me $9,481."</p>
+            <div class="financial-stats">
+              <div class="stat-box">
+                <span class="stat-label">Total Debt</span>
+                <span class="stat-value">$32,693</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">New Balance</span>
+                <span class="stat-value">$23,212</span>
+              </div>
+              <div class="stat-box highlighted">
+                <span class="stat-label">Total Savings</span>
+                <span class="stat-value">$9,481</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slider controls -->
+        <div class="slider-dots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="how-it-works-section">
+    <div class="wrap">
+      <div class="section-heading text-center">
+        <h2>Your Path To Becoming Debt Free</h2>
+        <p>Our process is simple and transparent. We work with you every step of the way.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Free Consultation</h3>
+          <p>We'll analyze your debt profile, check your options, and calculate your potential savings with zero upfront fees.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Affordable Single Plan</h3>
+          <p>Instead of paying multiple high-interest credit card minimums, you save into a single dedicated account you control.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Resolve & Save</h3>
+          <p>Our expert negotiation team settles your balances one by one for significantly less than what you originally owed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs Accordion Section -->
+  <section class="faq-section">
+    <div class="wrap">
+      <div class="section-heading text-center">
+        <h2>Frequently Asked Questions</h2>
+        <p>Got questions about debt relief? We have answers.</p>
+      </div>
+
+      <div class="faq-accordion-container">
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span>Why Trust National Debt Relief?</span>
+            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="accordion-content">
+            <p>National Debt Relief is one of the country's largest and most reputable debt settlement companies. We are BBB A+ accredited, have over 100,000 5-star ratings across various platforms, and have helped over 500,000 people resolve their debt since 2009. We only charge a fee once we successfully settle a debt for you.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span>What Makes Me A Good Candidate for Debt Relief?</span>
+            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="accordion-content">
+            <p>If you are struggling to make your monthly minimum payments, have credit card debt, medical bills, or personal loans totaling over $7,500, and want to avoid bankruptcy, you are an excellent candidate. You also need a steady source of income to fund your program savings account.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span>How Does Debt Relief Work?</span>
+            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="accordion-content">
+            <p>Instead of making high-interest minimum payments directly to your creditors, you make a single lower monthly deposit into a secure FDIC-insured savings account that you own. As your funds grow, our negotiation specialists contact your creditors to agree on settled amounts that are substantially less than what you owe, paying them off using your savings.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span>Can I Afford This?</span>
+            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="accordion-content">
+            <p>Yes. Our program payments are customized to fit your budget. Because we negotiate down your total balances and replace high credit card interest rates, your monthly program deposit is typically much lower than the sum of your current minimum credit card payments.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span>What Type Of Debt Does National Debt Relief Work With?</span>
+            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="accordion-content">
+            <p>We work with most unsecured debts, including credit card debt, personal loans, medical bills, store credit cards, lines of credit, and some private student loans. We cannot work with secured debts like home mortgages, car loans, or federal student loans.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compliance Disclaimer Footer -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-disclosure">
+        <p><strong>*Disclaimer & Program Details:</strong> Our clients' results depend on their specific situations and ability to complete the program. National Debt Relief does not guarantee that your debts will be resolved for a specific percentage or within a specific time period. We do not assume your debt, make monthly payments to creditors, or provide legal, tax, or bankruptcy advice. Program fees range from 15% to 25% of your enrolled debt, charged only when a settlement is reached. Using debt settlement programs can lead to collections, creditor lawsuits, and negative credit score impact during the program. Read and understand all program materials prior to enrollment.</p>
+        <p>National Debt Relief, LLC, 180 Maiden Lane, 30th Floor, New York, NY 10038. State licensing and specific disclosure requirements apply in certain states. Not available in all states; please check our licensing links for state-by-state availability details.</p>
+      </div>
+
+      <div class="footer-links-row">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Privacy Notice</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">State Disclosures & Licenses</a>
+        <a href="#">Do Not Sell My Info</a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 National Debt Relief, LLC. All rights reserved.</span>
+        <span>Moonshot Affiliate Campaign Landing Page Mockup.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redirecting you — CompareMyDebt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo">
+      <svg class="mark" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#1F4B43"/><path d="M9 17.5L14 22L23 11" stroke="#C89B3C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      CompareMyDebt
+    </a>
+    <a href="index.html" class="btn-ghost" style="padding:8px 16px;">Back to comparison</a>
+  </div>
+</header>
+
+<div class="redirect-wrap" data-redirect-root>
+  <div class="redirect-card">
+    <div class="redirect-mark" style="background:#1F4B43;" data-provider-mark>?</div>
+    <h1>Taking you to <span data-provider-name>the provider</span></h1>
+    <p>You're leaving CompareMyDebt.com to view current plans and pricing on their official site.</p>
+
+    <div class="redirect-progress"><div class="fill" data-progress-fill></div></div>
+    <div class="redirect-countdown" data-countdown>Redirecting in 5s…</div>
+
+    <a href="#" class="btn-primary" data-continue-btn>Continue now</a>
+
+    <div class="redirect-disclosure">
+      <strong>Before you go:</strong> CompareMyDebt.com may earn a referral fee if you enroll with <span data-provider-name>this provider</span> through this link, at no extra cost to you. Plan availability, fees, and accepted payment methods (including credit card) are set by the provider and may differ from what's shown on our comparison page — review their terms before enrolling.
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-disclosure">
+      CompareMyDebt.com is an independent comparison site. We accept compensation from some companies featured, which can affect placement and ratings shown elsewhere on this site.
+    </p>
+    <div class="foot-bottom">
+      <span>© 2026 CompareMyDebt.com — All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

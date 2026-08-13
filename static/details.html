@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Details | National Debt Relief</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="wrap nav-container">
+      <a href="index.html" class="logo">
+        <svg width="40" height="40" viewBox="0 0 200 200" class="logo-svg">
+          <rect width="200" height="200" rx="40" fill="#0b2c3d"/>
+          <path d="M100 30 L160 60 L160 120 C160 160 100 180 100 180 C100 180 40 160 40 120 L40 60 Z" fill="#00aa88" />
+          <polygon points="100,65 110,90 137,90 115,106 123,132 100,116 77,132 85,106 63,90 90,90" fill="#ffb400" />
+        </svg>
+        <div class="logo-text">
+          <span class="brand-title">NATIONAL</span>
+          <span class="brand-subtitle">DEBT RELIEF</span>
+        </div>
+      </a>
+      <div class="header-right">
+        <a href="tel:800-300-9550" class="call-us">
+          <span class="call-label">CALL US FREE:</span>
+          <span class="phone-number">800-300-9550</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar-outer">
+    <div class="progress-bar-inner" style="width: 40%"></div>
+    <div class="progress-steps">
+      <span class="ps done">1. Qualify</span>
+      <span class="ps active">2. Your Details</span>
+      <span class="ps">3. Personalize</span>
+      <span class="ps">4. Payment</span>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="wizard-page">
+    <div class="wizard-layout">
+      <!-- Form -->
+      <div class="wizard-form-card">
+        <div class="wiz-badge">Step 2 of 4</div>
+        <h1 class="wiz-title">Choose Courage and See Your Relief Options</h1>
+        <p class="wiz-subtitle">Your information is 100% secure and never shared without your permission.</p>
+
+        <form id="detailsForm" class="wizard-form" novalidate>
+          <div id="hiddenParamsContainer"></div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" name="firstName" placeholder="First Name" required autocomplete="given-name">
+              <span class="field-error" id="firstNameErr">Please enter your first name.</span>
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Last Name" required autocomplete="family-name">
+              <span class="field-error" id="lastNameErr">Please enter your last name.</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Email Address" required autocomplete="email">
+            <span class="field-error" id="emailErr">Please enter a valid email address.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" required autocomplete="tel" maxlength="14">
+            <span class="field-error" id="phoneErr">Please enter a valid 10-digit phone number.</span>
+          </div>
+
+          <div class="checkbox-option sms-opt">
+            <label class="custom-checkbox">
+              <input type="checkbox" name="smsOptIn" id="smsOptIn">
+              <span class="checkmark"></span>
+              <span class="label-text">I agree to receive SMS/text message updates about my application and program status.</span>
+            </label>
+          </div>
+
+          <div class="tcpa-text">
+            By clicking "See My Relief Options", you agree National Debt Relief may contact you at the provided phone number and email (including autodialed, auto-selected and prerecorded/artificial voice/AI voicebot calls). Consent is not required for services. You may email us; you can opt out anytime. You also agree to our <a href="#">Privacy Notice</a>, <a href="#">Privacy Policy</a> and <a href="#">Terms</a>, including arbitration of disputes.
+          </div>
+
+          <button type="submit" class="btn-submit" id="btnDetailsSubmit">See My Relief Options &rarr;</button>
+        </form>
+      </div>
+
+      <!-- Side Trust Box -->
+      <div class="wizard-trust-panel">
+        <div class="trust-box">
+          <div class="trust-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11z"/>
+            </svg>
+          </div>
+          <h3>Your Data Is Safe</h3>
+          <p>We use 256-bit SSL encryption on all data transfers. Your personal information is never sold to third parties.</p>
+        </div>
+
+        <div class="testimonial-mini">
+          <p class="mini-quote">"Madelyn T. had $53,234 in debt and paid <strong>$20,071 less</strong> than she owed. National Debt Relief made it happen."</p>
+          <div class="stars-row">★★★★★</div>
+          <span class="mini-name">Madelyn T. — Verified Client</span>
+        </div>
+
+        <div class="trust-stats-box">
+          <div class="tstat">
+            <span class="tstat-val">500K+</span>
+            <span class="tstat-label">Clients Helped</span>
+          </div>
+          <div class="tstat">
+            <span class="tstat-val">$10B+</span>
+            <span class="tstat-label">Debt Resolved</span>
+          </div>
+          <div class="tstat">
+            <span class="tstat-val">A+</span>
+            <span class="tstat-label">BBB Rating</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="wizard-footer">
+    <div class="wrap">
+      <p class="foot-disclosure">
+        National Debt Relief, LLC. We may receive compensation from providers. Debt settlement programs can negatively affect your credit score and may involve tax implications. Results vary. © 2026 National Debt Relief.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
